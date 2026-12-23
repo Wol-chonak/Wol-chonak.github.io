@@ -45,7 +45,7 @@ Built a fully reproducible, self-contained demo pipeline running custom **Nuclei
 
 ### Project 2 — Automated Staging Vulnerability Pipeline (Nuclei × Linear)
 
-> **MSIT Practical Internship (8 weeks / 320 hours, completed Jul 2026) · SaaS Startup (anonymized)**
+> **MSIT Practical Internship (May – Jul 2026 · 8 weeks / 320 hours) · SaaS Startup (anonymized)**
 
 Built a repeatable vulnerability scanning pipeline targeting isolated staging environments. Findings are parsed into structured tickets to streamline triage and track remediation through CI/CD.
 

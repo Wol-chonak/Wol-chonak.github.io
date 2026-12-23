@@ -34,7 +34,7 @@ Junior Cybersecurity Analyst with completed hands-on training (MSIT GmbH, 2,720 
 - Built a zero-dependency Node.js parser generating deduplicated Markdown reports, dry-run ticket payloads, and severity-based CI/CD gating.
 - **6 custom templates, all successfully tested in the CI pipeline.**
 
-### Automated Staging Vulnerability Pipeline (Nuclei × Linear) — *MSIT Practical Internship (8 weeks / 320 hours, completed Jul 2026), SaaS Startup (anonymized)*
+### Automated Staging Vulnerability Pipeline (Nuclei × Linear) — *MSIT Practical Internship (May – Jul 2026 · 8 weeks / 320 hours), SaaS Startup (anonymized)*
 - Developed **3 custom Nuclei YAML templates** for HTTP security headers, permissive CORS configurations, and exposed config/secret patterns against authorized staging targets.
 - Built a TypeScript sync script to parse JSON results, deduplicate active tickets in Linear, map severity to priority, and auto-close resolved findings on clean re-scans.
 - Integrated GitHub Actions severity-based exit gating (hard fail for Critical/High) and documented a staging-only isolation policy.
@@ -51,7 +51,7 @@ Junior Cybersecurity Analyst with completed hands-on training (MSIT GmbH, 2,720 
 ### MSIT GmbH (Master School Institute of Technology) — Cyber Analytics Bootcamp
 *Jun 3, 2025 – Feb 9, 2026 · 2,720 hours · 56 weeks (per certificate) · Issued Aug 2, 2026 · Specialization: AI Cybersecurity Analyst*
 
-- **Solo Project:** *Secure Network Implementation and Monitoring* *(practical internship documented under Projects above)*
+- **Solo Project:** *Secure Network Implementation and Monitoring*
 - **Core domains:** Windows & Linux administration, firewalls/VPNs/segmentation, IAM/MFA, encryption/PKI, system hardening, incident response, SQL/Bash/Python, virtualization & cloud fundamentals
 - **AI Security:** AI-augmented SIEM/SOAR/SOC workflows, adversarial & generative AI testing and defense
 
@@ -85,7 +85,7 @@ Junior Cybersecurity Analyst with completed hands-on training (MSIT GmbH, 2,720 
 ### Hospitality — *Freelance, Venue Staff & Bar Supervisor*
 *Feb 2019 – Jun 2026*
 
-- Freelance (from Feb 2019), venue bartender (Jul 2024 – Jun 2026), and Bar Supervisor (Sep 2024 – Mar 2025): supervised up to 10 staff, trained 10+ new hires on SOPs, maintained zero-discrepancy POS/cash reconciliation, and stayed calm under peak pressure.
+- Bar Supervisor (Sep 2024 – Mar 2025), venue bartender (Jul 2024 – Jun 2026), freelance (Feb 2019 – Aug 2024): supervised up to 10 staff, trained 10+ new hires on SOPs, maintained zero-discrepancy POS/cash reconciliation, and stayed calm under peak pressure.
 
 ### Event Management — *Team Lead*
 *May 2023 & May 2024*
