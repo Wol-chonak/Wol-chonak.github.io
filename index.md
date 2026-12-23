@@ -1,6 +1,6 @@
-# Cybersecurity Analyst Portfolio
+# Junior Cybersecurity Analyst Portfolio
 
-**Cybersecurity Analyst · SOC Operations (L1) · Vulnerability Management · NIST CSF**
+**Junior Cybersecurity Analyst · SOC Operations (L1) · Vulnerability Management · NIST CSF**
 
 > Supporting defensive security operations through structured triage, repeatable vulnerability scanning, and clear documentation.
 
@@ -15,7 +15,7 @@
 | Type | Credential / Program | Details / Date |
 |---|---|---|
 | **Certification** | **Google Cybersecurity Professional Certificate** | 9 courses · Issued **Nov 17, 2026** *(verification link provided privately with applications)* |
-| **Bootcamp** | **MSIT — Cyber Analytics Bootcamp** (*AI Cybersecurity Analyst*) | 2,720 hours · 56 weeks · Jun 3, 2025 – Feb 9, 2026 · Issued Aug 2, 2026 |
+| **Bootcamp** | **MSIT GmbH (Master School Institute of Technology)** — Cyber Analytics Bootcamp (*AI Cybersecurity Analyst*) | Jun 3, 2025 – Feb 9, 2026 · 2,720 hours · 56 weeks *(per certificate)* · Issued Aug 2, 2026 |
 
 ---
 
@@ -34,7 +34,7 @@
 Built a fully reproducible, self-contained demo pipeline running custom **Nuclei** YAML templates against an isolated **OWASP Juice Shop** container in **GitHub Actions**. A zero-dependency Node.js script parses JSONL results, deduplicates findings, generates a Markdown report and dry-run ticket payloads, and evaluates severity-based CI/CD exit gates.
 
 - **Scope:** 6 custom YAML templates (missing CSP, permissive CORS, exposed `/ftp` listing, exposed `/metrics`, Swagger UI `/api-docs/`, `robots.txt` recon)
-- **Verification:** CI runs real scans against `bkimminich/juice-shop` — [Run #51321979089](https://github.com/Wol-chonak/nuclei-juiceshop-demo/actions/runs/51321979089) (`2026-12-23`, 21s, `success`): **6/6 templates matched** (`3 Medium`, `2 Low`, `1 Info`; 5 dry-run ticket payloads, [report.md](https://github.com/Wol-chonak/nuclei-juiceshop-demo/blob/main/outputs/report.md))
+- **Verification:** **6 custom templates, all successfully tested in the CI pipeline** against `bkimminich/juice-shop` — see [`outputs/report.md`](https://github.com/Wol-chonak/nuclei-juiceshop-demo/blob/main/outputs/report.md)
 - **Local run:** Includes `docker-compose.yml` for one-command reproduction
 
 **Stack:** `Nuclei` · `YAML` · `Node.js` · `Docker` · `GitHub Actions` · `OWASP Juice Shop`
@@ -45,7 +45,7 @@ Built a fully reproducible, self-contained demo pipeline running custom **Nuclei
 
 ### Project 2 — Automated Staging Vulnerability Pipeline (Nuclei × Linear)
 
-> **Internship Project · SaaS Startup (anonymized)** · 8-week / 320-hour internship · NIST CSF v2.0 Aligned
+> **MSIT Practical Internship (8 weeks / 320 hours, completed Jul 2026) · SaaS Startup (anonymized)**
 
 Built a repeatable vulnerability scanning pipeline targeting isolated staging environments. Findings are parsed into structured tickets to streamline triage and track remediation through CI/CD.
 
@@ -90,7 +90,7 @@ Documented why combining a template scanner and a DAST proxy covers distinct ris
 
 <a id="project-owasp"></a>
 
-### Project 3 — OWASP AI Top 10 — LLM Security Audit Prompt
+### Project 3 — OWASP Top 10 for LLM Applications — Audit Prompt
 
 > **Independent Research Project**
 
@@ -100,7 +100,7 @@ Structured an agent-ready security assessment prompt aligned with the **OWASP To
 - **LLM02–LLM10** — Sensitive information disclosure, supply chain, data/model poisoning, improper output handling, excessive agency, system prompt leakage, vector/embedding weaknesses, misinformation, unbounded consumption
 - Enforces a structured Markdown report schema (status, severity, evidence, remediation, risk matrix, roadmap) and includes a Python starter skeleton for automated probe testing
 
-**Stack:** `Python` · `OWASP LLM Top 10 (2025)` · `NIST AI RMF` · `MITRE ATLAS`
+**Stack:** `Python` · `OWASP Top 10 for LLM Applications (2025)` · `NIST AI RMF` · `MITRE ATLAS`
 
 ---
 
@@ -116,7 +116,7 @@ Structured an agent-ready security assessment prompt aligned with the **OWASP To
 | **Operating Systems** | Linux/Bash, Windows Server |
 | **Programming & Scripting** | Python (Automation/Scripting), SQL, PowerShell (Basic Administration), TypeScript, Node.js, YAML |
 | **CI/CD & Cloud Security** | GitHub Actions, Docker, severity-based gating, virtualization & cloud fundamentals (IaaS/SaaS/VMs/containers), REST APIs |
-| **Frameworks & Standards** | NIST CSF v2.0 (ID, PR, DE, RS), ISO 27001 (Basic Principles), GDPR/HIPAA basics, OWASP Top 10 (Web & LLM) |
+| **Frameworks & Standards** | NIST CSF v2.0 (ID, PR, DE, RS), ISO 27001 (Basic Principles), GDPR Basics, OWASP Top 10 (Web & LLM) |
 | **AI Security** | AI-augmented SOC/SOAR/SIEM workflows, Adversarial & Generative AI concepts, LLM red teaming |
 
 ---
