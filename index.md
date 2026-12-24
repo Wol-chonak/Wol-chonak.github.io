@@ -1,6 +1,13 @@
-# Junior Cybersecurity Analyst Portfolio
-
-**Junior Cybersecurity Analyst · SOC Operations (L1) · Vulnerability Management · NIST CSF**
+---
+layout: default
+title: Junior Cybersecurity Analyst Portfolio
+heading: Junior Cybersecurity Analyst Portfolio
+subtitle: Junior Cybersecurity Analyst · SOC Operations (L1) · Vulnerability Management · NIST CSF
+lang: en
+alt_lang: de
+alt_url: /de/
+permalink: /
+---
 
 > Supporting defensive security operations through structured triage, repeatable vulnerability scanning, and clear documentation.
 
@@ -8,9 +15,8 @@
 
 ---
 
-<a id="certifications"></a>
-
 ## Certifications & Training
+{: #certifications}
 
 | Type | Credential / Program | Details / Date |
 |---|---|---|
@@ -19,15 +25,13 @@
 
 ---
 
-<a id="projects"></a>
-
 ## Projects
+{: #projects}
 
 ---
 
-<a id="project-juiceshop"></a>
-
 ### Project 1 — Nuclei × OWASP Juice Shop CI Demo *(Public, Reproducible)*
+{: #project-juiceshop}
 
 > **Public Lab Repository:** [github.com/Wol-chonak/nuclei-juiceshop-demo](https://github.com/Wol-chonak/nuclei-juiceshop-demo)
 
@@ -41,9 +45,8 @@ Built a fully reproducible, self-contained demo pipeline running custom **Nuclei
 
 ---
 
-<a id="project-nuclei"></a>
-
 ### Project 2 — Automated Staging Vulnerability Pipeline (Nuclei × Linear)
+{: #project-nuclei}
 
 > **MSIT Practical Internship (May – Jul 2026 · 8 weeks / 320 hours) · SaaS Startup (anonymized)**
 
@@ -74,9 +77,8 @@ Built a repeatable vulnerability scanning pipeline targeting isolated staging en
 
 ---
 
-<a id="nuclei-vs-zap"></a>
-
 ### Nuclei vs. OWASP ZAP — Complementary Coverage
+{: #nuclei-vs-zap}
 
 Documented why combining a template scanner and a DAST proxy covers distinct risk classes in staging:
 
@@ -88,9 +90,8 @@ Documented why combining a template scanner and a DAST proxy covers distinct ris
 
 ---
 
-<a id="project-owasp"></a>
-
 ### Project 3 — OWASP Top 10 for LLM Applications — Audit Prompt
+{: #project-owasp}
 
 > **Independent Research Project**
 
@@ -104,9 +105,8 @@ Structured an agent-ready security assessment prompt aligned with the **OWASP To
 
 ---
 
-<a id="skills"></a>
-
 ## Core Competencies
+{: #skills}
 
 | Category | Skills |
 |---|---|
@@ -121,9 +121,8 @@ Structured an agent-ready security assessment prompt aligned with the **OWASP To
 
 ---
 
-<a id="contact"></a>
-
 ## Contact
+{: #contact}
 
 - Full background: [Resume](./resume/)
 - GitHub: [github.com/Wol-chonak](https://github.com/Wol-chonak)

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+{% seo %}
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#353535">
+    {% if page.alt_url %}
+    <link rel="alternate" hreflang="{{ page.alt_lang }}" href="{{ page.alt_url | absolute_url }}">
+    {% endif %}
+  </head>
+  <body>
+    {% assign current_lang = page.lang | default: 'en' %}
+    {% assign is_de = false %}
+    {% if current_lang == 'de' %}
+      {% assign is_de = true %}
+    {% endif %}
+
+    <header id="header">
+      <nav aria-label="{% if is_de %}Seitenkopf{% else %}Site{% endif %}">
+        <ul class="header-bar">
+          <li class="fork">
+            <a href="{{ site.github.repository_url }}">
+              {% if is_de %}Auf GitHub ansehen{% else %}View On GitHub{% endif %}
+            </a>
+          </li>
+          {% if page.alt_url %}
+          <li class="lang-switch-group">
+            {% if is_de %}
+              <a class="lang-btn" href="{{ page.alt_url | relative_url }}" hreflang="en" lang="en">English</a>
+              <span class="lang-btn is-active" aria-current="page" lang="de">Deutsch</span>
+            {% else %}
+              <span class="lang-btn is-active" aria-current="page" lang="en">English</span>
+              <a class="lang-btn" href="{{ page.alt_url | relative_url }}" hreflang="de" lang="de">Deutsch</a>
+            {% endif %}
+          </li>
+          {% endif %}
+        </ul>
+      </nav>
+    </header>
+
+    <div class="wrapper">
+      <main id="main-content">
+        <section>
+          <div id="title">
+            <h1>{{ page.heading | default: site.title }}</h1>
+            <p>{{ page.subtitle | default: site.description }}</p>
+
+            {% if page.alt_url %}
+            <nav class="lang-cta-wrap" aria-label="{% if is_de %}Sprachauswahl{% else %}Language{% endif %}">
+              {% if is_de %}
+                <a class="lang-cta" href="{{ page.alt_url | relative_url }}" hreflang="en" lang="en">
+                  Switch to English Version
+                </a>
+              {% else %}
+                <a class="lang-cta" href="{{ page.alt_url | relative_url }}" hreflang="de" lang="de">
+                  Zur deutschen Version wechseln
+                </a>
+              {% endif %}
+            </nav>
+            {% endif %}
+
+            <hr>
+            <span class="credits left">
+              {% if is_de %}Betreut von{% else %}Maintained by{% endif %}
+              <a href="{{ site.github.owner_url }}">{{ site.github.owner_name }}</a>
+            </span>
+            <span class="credits right">
+              {% if is_de %}Gehostet auf GitHub Pages{% else %}Hosted on GitHub Pages{% endif %}
+            </span>
+          </div>
+
+          {{ content }}
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

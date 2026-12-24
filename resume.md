@@ -1,12 +1,13 @@
 ---
 layout: default
 title: Resume
+heading: Resume — Junior Cybersecurity Analyst
+subtitle: SOC Operations (L1) · Vulnerability Management · Incident Response
+lang: en
+alt_lang: de
+alt_url: /de/resume/
 permalink: /resume/
 ---
-
-# Resume — Junior Cybersecurity Analyst
-
-**SOC Operations (L1) · Vulnerability Management · Incident Response**
 
 [← Back to Portfolio](../)
 
@@ -82,7 +83,7 @@ Junior Cybersecurity Analyst with completed hands-on training (MSIT GmbH, 2,720 
 
 ## Additional Experience *(Anonymized, Condensed)*
 
-### Hospitality — *Freelance, Venue Staff & Bar Supervisor*
+### Hospitality — *Bar Supervisor & Bartender*
 *Feb 2019 – Jun 2026*
 
 - Bar Supervisor (Sep 2024 – Mar 2025), venue bartender (Jul 2024 – Jun 2026), freelance (Feb 2019 – Aug 2024): supervised up to 10 staff, trained 10+ new hires on SOPs, maintained zero-discrepancy POS/cash reconciliation, and stayed calm under peak pressure.
